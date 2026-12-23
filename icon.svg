@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B0B0D"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#FF1F40" stroke-width="18"/>
+  <circle cx="256" cy="256" r="150" fill="#141417" stroke="#E8A338" stroke-width="6" stroke-dasharray="18 12"/>
+  <text x="256" y="250" text-anchor="middle" fill="#FF1F40" font-family="sans-serif" font-weight="900" font-size="112">TLA</text>
+  <text x="256" y="330" text-anchor="middle" fill="#F5F7FA" font-family="sans-serif" font-weight="800" font-size="56" letter-spacing="6">2K27</text>
+</svg>
